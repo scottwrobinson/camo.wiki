@@ -11,7 +11,7 @@ In general, Camo plans to move to v1.0 when all major issues and features have b
 - Improve automated test coverage for Mongo ([#74](https://github.com/scottwrobinson/camo/issues/74))
 
 ### v1.0.0
-- Move schema declaration out of constructor
+- Move schema declaration out of constructor ([#25](https://github.com/scottwrobinson/camo/issues/25))
 - Support usage in browser
 - Deep reference loading
 - Github pages documentation site
