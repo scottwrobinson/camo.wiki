@@ -13,3 +13,5 @@ A running todo list for features, fixes, etc. Items on the list either originate
   - Code organization
   - Code structure/re-use
 - Move schema declaration out of constructor and in to static method
+- Move repo to an org
+- Start documentation site on Github Pages
