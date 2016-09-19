@@ -3,6 +3,7 @@ A running todo list for features, fixes, etc. Items on the list either originate
 ### Minor Updates/Fixes
 - Code quality
   - ~~Consistent indentation~~ (upcoming v0.13.0)
+  - Add function-level documentation (in progress)
   - Use ES6 features
 - Remove deprecated features
   - Aliases: `id`, `loadOne`, `loadMany`, etc.
