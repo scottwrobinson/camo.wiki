@@ -8,6 +8,11 @@ A running todo list for features, fixes, etc. Items on the list either originate
 - Remove deprecated features
   - Aliases: `id`, `loadOne`, `loadMany`, etc.
   - Collection name in constructor
+- Expand documentation of find/findOne
+  - Document ability to use regex wildcards to do like queries
+    - Example: Person.find({lastName: /Smith.*/}) -> finds all Persons that have lastName that starts with 'Smith'
+    - Example: Person.find({lastName: /.*Smith/}) -> finds all Persons that have lastName that ends with 'Smith'
+    - Example: Person.find({lastName: /.*Smith.*/}) -> finds all Persons that have lastName that contains 'Smith'
 
 ### Major Updates/Fixes
 - Code quality
